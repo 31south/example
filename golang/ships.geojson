@@ -1,0 +1,5045 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.657995,
+          57.706604999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 106,
+        "heading": 130,
+        "mmsi": 230179120,
+        "navigationalStatus": 7,
+        "shipName": "F/V GLOMSKAR",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.082646666666667,
+          55.677373333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 88.5,
+        "heading": 95,
+        "mmsi": 219023833,
+        "navigationalStatus": 0,
+        "shipName": "DANPILOT DELTA      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.305635,
+          39.45943
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 80,
+        "heading": 511,
+        "mmsi": 645259000,
+        "navigationalStatus": 0,
+        "shipName": "DN85",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.62304999999999,
+          47.56183166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 189,
+        "heading": 313,
+        "mmsi": 368612000,
+        "navigationalStatus": 0,
+        "shipName": "RICH PASSAGE 1      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -79.95250333333334,
+          32.85485833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 316,
+        "heading": 58,
+        "mmsi": 367602520,
+        "navigationalStatus": 0,
+        "shipName": "MOIRA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.931116666666667,
+          53.315218333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244236641,
+        "navigationalStatus": 5,
+        "shipName": "SAILING HOME",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.6868350000000003,
+          51.617558333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 251,
+        "heading": 511,
+        "mmsi": 245751000,
+        "navigationalStatus": 7,
+        "shipName": "MAATJE-ADRIANA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          25.887275,
+          59.94177166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 255.8,
+        "heading": 253,
+        "mmsi": 273411440,
+        "navigationalStatus": 0,
+        "shipName": "SVYATAYA VARVARA    ",
+        "sog": 7.5,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.59141,
+          51.902118333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244010910,
+        "navigationalStatus": 5,
+        "shipName": "CLEAN SEAS 1",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.12786,
+          49.29211333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 274.2,
+        "heading": 47,
+        "mmsi": 366937270,
+        "navigationalStatus": 0,
+        "shipName": "FANTASIA            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          104.94552999999999,
+          -2.0991833333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 226.8,
+        "heading": 511,
+        "mmsi": 525110670,
+        "navigationalStatus": 15,
+        "shipName": "PERMATA BORNEO 1    ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.74766666666666,
+          45.65018
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 302.6,
+        "heading": 511,
+        "mmsi": 367425950,
+        "navigationalStatus": 3,
+        "shipName": "SEA HAWK            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.37003,
+          51.26121833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 88.6,
+        "heading": 511,
+        "mmsi": 244170263,
+        "navigationalStatus": 0,
+        "shipName": "SOVEREIGN",
+        "sog": 1.3,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.77961,
+          52.95874
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244842000,
+        "navigationalStatus": 15,
+        "shipName": "DVV2503",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.04990666666666,
+          35.098145
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 79,
+        "heading": 511,
+        "mmsi": 440800305,
+        "navigationalStatus": 15,
+        "shipName": "ROK GOV VESSEL ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.452191666666666,
+          59.08201833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 285.2,
+        "heading": 250,
+        "mmsi": 257714700,
+        "navigationalStatus": 0,
+        "shipName": "STRUTEN             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.552616666666667,
+          57.392050000000005
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 130,
+        "heading": 130,
+        "mmsi": 636021956,
+        "navigationalStatus": 0,
+        "shipName": "EXPLORER            ",
+        "sog": 5.9,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.486141666666667,
+          54.48496
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 114.2,
+        "heading": 114,
+        "mmsi": 209659000,
+        "navigationalStatus": 0,
+        "shipName": "CONTAINERSHIPSAURORA",
+        "sog": 16.9,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          151.0253066666667,
+          -33.81453
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 105.1,
+        "heading": 107,
+        "mmsi": 503178210,
+        "navigationalStatus": 0,
+        "shipName": "RUBY PAYNE-SCOTT    ",
+        "sog": 6.8,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.632266666666666,
+          52.46975166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244710433,
+        "navigationalStatus": 0,
+        "shipName": "SANTINA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -93.21324666666666,
+          29.460928333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0.3,
+        "heading": 1,
+        "mmsi": 212287000,
+        "navigationalStatus": 0,
+        "shipName": "AAL GALVESTON       ",
+        "sog": 14.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.736535,
+          59.250260000000004
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 257514900,
+        "navigationalStatus": 5,
+        "shipName": "FOLDEN",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.17165,
+          49.11184166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 110.6,
+        "heading": 511,
+        "mmsi": 316001221,
+        "navigationalStatus": 0,
+        "shipName": "WILLIAM MACK",
+        "sog": 7.9,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -48.77522333333333,
+          -1.4963666666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 95.6,
+        "heading": 41,
+        "mmsi": 450485000,
+        "navigationalStatus": 1,
+        "shipName": "JULIA AK            ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.958761666666668,
+          57.70699166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 354.2,
+        "heading": 121,
+        "mmsi": 265592200,
+        "navigationalStatus": 0,
+        "shipName": "MEDVIND             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.793343333333333,
+          57.5984
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 111,
+        "mmsi": 219020688,
+        "navigationalStatus": 0,
+        "shipName": "RESCUER",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.869798333333334,
+          57.689371666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 203.8,
+        "heading": 199,
+        "mmsi": 266475000,
+        "navigationalStatus": 0,
+        "shipName": "NAUTILUS            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -58.437875,
+          -34.40809
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 151.2,
+        "heading": 150,
+        "mmsi": 701125000,
+        "navigationalStatus": 0,
+        "shipName": "DANIEL F            ",
+        "sog": 10.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -93.95556499999999,
+          29.79413333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 54,
+        "heading": 340,
+        "mmsi": 366997840,
+        "navigationalStatus": 0,
+        "shipName": "MARY KAY            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -93.86582666666666,
+          29.979654999999998
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 104.9,
+        "heading": 102,
+        "mmsi": 368433550,
+        "navigationalStatus": 0,
+        "shipName": "J THEMISTOCLIS MORAN",
+        "sog": 7.7,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.028616666666666,
+          55.979733333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 208.7,
+        "heading": 210,
+        "mmsi": 230689000,
+        "navigationalStatus": 0,
+        "shipName": "UIKKU               ",
+        "sog": 12.4,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.773995,
+          52.40171
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 222.9,
+        "heading": 18,
+        "mmsi": 255915985,
+        "navigationalStatus": 5,
+        "shipName": "STEN BALTIC         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.86586,
+          52.15491
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 148.7,
+        "heading": 511,
+        "mmsi": 244650180,
+        "navigationalStatus": 5,
+        "shipName": "RES NOVA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          7.823411666666667,
+          63.189096666666664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 47.5,
+        "heading": 48,
+        "mmsi": 258478000,
+        "navigationalStatus": 0,
+        "shipName": "VESTERALEN          ",
+        "sog": 14.4,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.709341666666666,
+          53.552863333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 28.7,
+        "heading": 260,
+        "mmsi": 259032000,
+        "navigationalStatus": 3,
+        "shipName": "ENERGY DUCHESS      ",
+        "sog": 0.4,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.7728783333333333,
+          57.50643166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 235003460,
+        "navigationalStatus": 7,
+        "shipName": "SHEKINAH INS155",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          17.55281,
+          58.890665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 352,
+        "heading": 511,
+        "mmsi": 265654090,
+        "navigationalStatus": 15,
+        "shipName": "BRANNSKAR",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.10699166666667,
+          49.31205833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 258.3,
+        "heading": 177,
+        "mmsi": 316033783,
+        "navigationalStatus": 0,
+        "shipName": "SEASPAN RAIDER      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.03580666666667,
+          35.093685
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 192.5,
+        "heading": 511,
+        "mmsi": 440137320,
+        "navigationalStatus": 0,
+        "shipName": "ULSAN 103",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.219926666666667,
+          51.49661833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 172.3,
+        "heading": 511,
+        "mmsi": 211547860,
+        "navigationalStatus": 0,
+        "shipName": "FRANCONIA",
+        "sog": 10.2,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.509645,
+          38.01109333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 156,
+        "heading": 511,
+        "mmsi": 247281700,
+        "navigationalStatus": 5,
+        "shipName": "FALISCA             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.113988333333333,
+          52.02632333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244690805,
+        "navigationalStatus": 0,
+        "shipName": "VECHTLAND",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.812565,
+          51.97034333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 311.7,
+        "heading": 511,
+        "mmsi": 244660148,
+        "navigationalStatus": 5,
+        "shipName": "ALVENO",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -3.262156666666667,
+          53.32232833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 221,
+        "heading": 511,
+        "mmsi": 235036365,
+        "navigationalStatus": 0,
+        "shipName": "WINDCAT 3",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          29.604528333333334,
+          70.84230833333332
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 123.5,
+        "heading": 124,
+        "mmsi": 257536700,
+        "navigationalStatus": 8,
+        "shipName": "ASBJORN_SELSBANE    ",
+        "sog": 9.7,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.1166583333333335,
+          36.125885000000004
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 81.7,
+        "heading": 79,
+        "mmsi": 538009402,
+        "navigationalStatus": 0,
+        "shipName": "SYLVIA              ",
+        "sog": 13.2,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.211388333333333,
+          53.410385
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 353,
+        "heading": 250,
+        "mmsi": 245150000,
+        "navigationalStatus": 7,
+        "shipName": "WL20 PIETER KEES",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.893616666666667,
+          52.38375166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244314925,
+        "navigationalStatus": 0,
+        "shipName": "WASHINGTON",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.496973333333333,
+          48.38211666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 254.7,
+        "heading": 511,
+        "mmsi": 227592820,
+        "navigationalStatus": 15,
+        "shipName": "TREBERON            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -70.93322833333333,
+          41.02737666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 2.4,
+        "heading": 511,
+        "mmsi": 367577710,
+        "navigationalStatus": 0,
+        "shipName": "BARBARA ANN",
+        "sog": 4.1,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -70.116675,
+          41.33085666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 150.8,
+        "heading": 149,
+        "mmsi": 367174060,
+        "navigationalStatus": 0,
+        "shipName": "EAGLE               ",
+        "sog": 14.2,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -76.56299166666666,
+          39.24988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 143.7,
+        "heading": 142,
+        "mmsi": 205443000,
+        "navigationalStatus": 0,
+        "shipName": "GOLDEN FRIDGE       ",
+        "sog": 4.9,
+        "source": "aisstream",
+        "timestamp": "2026-07-26T01:45:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.911896666666666,
+          52.347681666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244996501,
+        "navigationalStatus": 0,
+        "shipName": "LAUTTA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.18903166666668,
+          47.57082666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 287.3,
+        "heading": 511,
+        "mmsi": 366795290,
+        "navigationalStatus": 0,
+        "shipName": "JADE PANAMA         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -3.000523333333333,
+          53.38073833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 339.9,
+        "heading": 150,
+        "mmsi": 538009197,
+        "navigationalStatus": 5,
+        "shipName": "PACIFIC EMERALD     ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.168793333333333,
+          54.36405833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 80.1,
+        "heading": 73,
+        "mmsi": 255915581,
+        "navigationalStatus": 0,
+        "shipName": "BALTIC MOON         ",
+        "sog": 10,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          23.032098333333334,
+          63.83844166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 52.6,
+        "heading": 303,
+        "mmsi": 230988890,
+        "navigationalStatus": 15,
+        "shipName": "PILOT L138          ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.823276666666667,
+          53.445074999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 195.1,
+        "heading": 103,
+        "mmsi": 244485000,
+        "navigationalStatus": 0,
+        "shipName": "GRUNO V             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -71.12813833333333,
+          41.210298333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 328.1,
+        "heading": 211,
+        "mmsi": 368315820,
+        "navigationalStatus": 0,
+        "shipName": "WINDSERVE GENESIS",
+        "sog": 0.2,
+        "source": "aisstream",
+        "timestamp": "9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.516366666666667,
+          52.16697666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244029281,
+        "navigationalStatus": 0,
+        "shipName": "OVH",
+        "sog": 1.3,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.528856666666666,
+          54.53488333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 202.8,
+        "heading": 57,
+        "mmsi": 319192200,
+        "navigationalStatus": 5,
+        "shipName": "FASSA               ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          115.76572666666667,
+          -32.14402166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 224.6,
+        "heading": 270,
+        "mmsi": 503425000,
+        "navigationalStatus": 5,
+        "shipName": "ABFC CAPE LEVEQUE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.764105,
+          51.818158333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 46.7,
+        "heading": 220,
+        "mmsi": 245443000,
+        "navigationalStatus": 5,
+        "shipName": "JETSED",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.377425,
+          57.59892833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 234.5,
+        "heading": 246,
+        "mmsi": 232063161,
+        "navigationalStatus": 0,
+        "shipName": "SPICA TIDE          ",
+        "sog": 12.2,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.392525,
+          52.25821833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244810085,
+        "navigationalStatus": 5,
+        "shipName": "CHALLENGER",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.609478333333333,
+          51.809684999999995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 334,
+        "heading": 211,
+        "mmsi": 253242471,
+        "navigationalStatus": 0,
+        "shipName": "HERKULES VIII",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.158216666666666,
+          53.03733333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 233,
+        "heading": 234,
+        "mmsi": 538010993,
+        "navigationalStatus": 0,
+        "shipName": "AEOLIAN VICTORY     ",
+        "sog": 11.1,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.450258333333333,
+          51.23930666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 180,
+        "heading": 511,
+        "mmsi": 244650896,
+        "navigationalStatus": 5,
+        "shipName": "CYRANO",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.507395,
+          51.695095
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 265.1,
+        "heading": 511,
+        "mmsi": 244820397,
+        "navigationalStatus": 0,
+        "shipName": "SIBO",
+        "sog": 8.9,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.39084833333333335,
+          49.63131333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 339.5,
+        "heading": 339,
+        "mmsi": 228457600,
+        "navigationalStatus": 0,
+        "shipName": "GUILLAUMEDENORMANDIE",
+        "sog": 13,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          25.981583333333333,
+          59.84334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 41,
+        "heading": 208,
+        "mmsi": 538012529,
+        "navigationalStatus": 1,
+        "shipName": "M/V EPOS            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -86.98572666666668,
+          20.535958333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 142.3,
+        "heading": 511,
+        "mmsi": 345110009,
+        "navigationalStatus": 5,
+        "shipName": "MEXICO IV           ",
+        "sog": 19.3,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.339825,
+          61.13576
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 319,
+        "heading": 179,
+        "mmsi": 257061390,
+        "navigationalStatus": 0,
+        "shipName": "RESTLESS WIND",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.010298333333333,
+          58.76398666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 277.9,
+        "heading": 275,
+        "mmsi": 257282700,
+        "navigationalStatus": 7,
+        "shipName": "VAAGAN AA-5-G",
+        "sog": 1.7,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.900536666666666,
+          67.40622833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 17.5,
+        "heading": 511,
+        "mmsi": 257133620,
+        "navigationalStatus": 15,
+        "shipName": "OEYVIKING",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          14.684691666666668,
+          55.407289999999996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 55.8,
+        "heading": 59,
+        "mmsi": 268237000,
+        "navigationalStatus": 0,
+        "shipName": "AMIRA MARYANA       ",
+        "sog": 12.5,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          22.915078333333334,
+          59.81013
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 30.3,
+        "heading": 93,
+        "mmsi": 230992370,
+        "navigationalStatus": 0,
+        "shipName": "MT2301              ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.771695,
+          57.50443166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 41.2,
+        "heading": 206,
+        "mmsi": 234900000,
+        "navigationalStatus": 7,
+        "shipName": "DEESIDE BCK595",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.596185,
+          58.33973666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 257402900,
+        "navigationalStatus": 5,
+        "shipName": "SKONNERTEN SOLRIK",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.178553333333333,
+          51.93824166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 343,
+        "heading": 511,
+        "mmsi": 205542090,
+        "navigationalStatus": 0,
+        "shipName": "ALEXIA",
+        "sog": 2.2,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.09329,
+          35.10892166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 295.1,
+        "heading": 315,
+        "mmsi": 440115430,
+        "navigationalStatus": 0,
+        "shipName": "TAHITI",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -8.795261666666667,
+          41.15591833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 258.7,
+        "heading": 511,
+        "mmsi": 263406860,
+        "navigationalStatus": 15,
+        "shipName": "-ORLANDO DANIEL",
+        "sog": 6.1,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          14.505433333333334,
+          35.90837833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 205.1,
+        "heading": 301,
+        "mmsi": 229113000,
+        "navigationalStatus": 0,
+        "shipName": "YOUR WISDOM         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.435013333333333,
+          52.522198333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244740775,
+        "navigationalStatus": 15,
+        "shipName": "NIEUWLAND",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          30.999663333333334,
+          -29.887948333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 212.2,
+        "heading": 20,
+        "mmsi": 538004190,
+        "navigationalStatus": 5,
+        "shipName": "TROY                ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          23.683405,
+          37.93057666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 210,
+        "mmsi": 240605000,
+        "navigationalStatus": 0,
+        "shipName": "BELLA STELLA       ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.088445,
+          53.87726833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 258.7,
+        "heading": 260,
+        "mmsi": 255802490,
+        "navigationalStatus": 0,
+        "shipName": "BREB TIMBER         ",
+        "sog": 8.8,
+        "source": "aisstream",
+        "timestamp": "9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.0132400000000001,
+          49.41012333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 15.3,
+        "heading": 15,
+        "mmsi": 305620000,
+        "navigationalStatus": 5,
+        "shipName": "KAILI",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -73.514365,
+          45.566381666666665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 14.2,
+        "heading": 29,
+        "mmsi": 538009145,
+        "navigationalStatus": 0,
+        "shipName": "FEDERAL FRANKLIN    ",
+        "sog": 6.9,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.051575,
+          35.12222166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 330,
+        "heading": 511,
+        "mmsi": 440191790,
+        "navigationalStatus": 0,
+        "shipName": "ARA1HO",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.205243333333334,
+          52.52417166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 116.1,
+        "heading": 511,
+        "mmsi": 211534580,
+        "navigationalStatus": 0,
+        "shipName": "SCHUB 2329",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.6284433333333337,
+          39.561193333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 258,
+        "heading": 191,
+        "mmsi": 319197300,
+        "navigationalStatus": 5,
+        "shipName": "VALQUEST",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -80.16203833333334,
+          26.098925
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 60.5,
+        "heading": 511,
+        "mmsi": 319171700,
+        "navigationalStatus": 5,
+        "shipName": "PHARAOH             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.69352,
+          54.39900333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 261182543,
+        "navigationalStatus": 8,
+        "shipName": "RSP-SB 110",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.486121666666666,
+          52.49186666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 218031040,
+        "navigationalStatus": 0,
+        "shipName": "GUSTAV",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.345643333333333,
+          53.78793833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 304.3,
+        "heading": 261,
+        "mmsi": 211474990,
+        "navigationalStatus": 0,
+        "shipName": "ERNST STURM         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.087235,
+          54.18181166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 208.3,
+        "heading": 2,
+        "mmsi": 211889210,
+        "navigationalStatus": 0,
+        "shipName": "CARPE DIEM",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.818193333333334,
+          52.470105
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244870760,
+        "navigationalStatus": 5,
+        "shipName": "DUBLIN",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.8194700000000004,
+          51.329134999999994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 162,
+        "heading": 159,
+        "mmsi": 255916483,
+        "navigationalStatus": 0,
+        "shipName": "INGA ESSBERGER",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.8185833333333337,
+          51.330616666666664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 64.6,
+        "heading": 158,
+        "mmsi": 259034000,
+        "navigationalStatus": 0,
+        "shipName": "WILSON NORTH        ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -97.40893,
+          27.811768333333337
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 185.4,
+        "heading": 177,
+        "mmsi": 367364760,
+        "navigationalStatus": 5,
+        "shipName": "LEXIE M             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.2508,
+          51.9208
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 253.3,
+        "heading": 511,
+        "mmsi": 244630031,
+        "navigationalStatus": 0,
+        "shipName": "RWS 23              ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          151.21173,
+          -33.86072
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 293.6,
+        "heading": 189,
+        "mmsi": 503106820,
+        "navigationalStatus": 0,
+        "shipName": "FAIRLIGHT           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          111.76436666666667,
+          -6.55915
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 122.5,
+        "heading": 123,
+        "mmsi": 525119139,
+        "navigationalStatus": 0,
+        "shipName": "MT.EMMANUEL",
+        "sog": 11.7,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -80.16663,
+          26.098468333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 214,
+        "mmsi": 339000073,
+        "navigationalStatus": 5,
+        "shipName": "KINGS LAIR          ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.873258333333334,
+          52.40078666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 134.7,
+        "heading": 511,
+        "mmsi": 244750650,
+        "navigationalStatus": 15,
+        "shipName": "MOSELLA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.303365,
+          53.335035
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 34,
+        "heading": 116,
+        "mmsi": 211411940,
+        "navigationalStatus": 7,
+        "shipName": "CUX-12 ELENA  ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.97184166666666,
+          49.29455166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 87.6,
+        "heading": 74,
+        "mmsi": 316020998,
+        "navigationalStatus": 5,
+        "shipName": "OCEAN GRANVILLE     ",
+        "sog": 0.7,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.03927,
+          51.82103333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 17,
+        "heading": 45,
+        "mmsi": 244806000,
+        "navigationalStatus": 0,
+        "shipName": "SL22 STELLA MARIS   ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.085336666666667,
+          59.33112166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 265614020,
+        "navigationalStatus": 0,
+        "shipName": "RODLOGA ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.43216,
+          51.884055
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244013659,
+        "navigationalStatus": 0,
+        "shipName": "AREND",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.793283333333333,
+          55.67835
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 7.9,
+        "heading": 7,
+        "mmsi": 255806445,
+        "navigationalStatus": 0,
+        "shipName": "VASCO DA GAMA",
+        "sog": 15.5,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.6846699999999997,
+          51.46142833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244650888,
+        "navigationalStatus": 0,
+        "shipName": "VLB-1",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.023063333333334,
+          51.87887333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 310.6,
+        "heading": 305,
+        "mmsi": 211173020,
+        "navigationalStatus": 0,
+        "shipName": "WOERTH 1\u00262",
+        "sog": 9,
+        "source": "aisstream",
+        "timestamp": "24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.31202,
+          51.95292
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 102.7,
+        "heading": 306,
+        "mmsi": 277574000,
+        "navigationalStatus": 5,
+        "shipName": "ACACIA SEAWAYS",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          106.87967166666667,
+          -6.096305
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 268.5,
+        "heading": 511,
+        "mmsi": 525015381,
+        "navigationalStatus": 0,
+        "shipName": "KMP MUSTHIKA KENCANA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.23043,
+          49.96772333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 270.4,
+        "heading": 272,
+        "mmsi": 210780000,
+        "navigationalStatus": 0,
+        "shipName": "ISLE OF INISHEER",
+        "sog": 20.2,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.847435,
+          51.65197833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244660923,
+        "navigationalStatus": 0,
+        "shipName": "CADENZA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.44914,
+          54.992648333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 307.5,
+        "heading": 511,
+        "mmsi": 235000465,
+        "navigationalStatus": 0,
+        "shipName": "HADRIAN             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.27138,
+          51.31004166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 165.2,
+        "heading": 160,
+        "mmsi": 205730000,
+        "navigationalStatus": 0,
+        "shipName": "VB SOUTHAMPTON      ",
+        "sog": 4.5,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -3.4879683333333333,
+          43.76436
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 346,
+        "heading": 511,
+        "mmsi": 224028250,
+        "navigationalStatus": 7,
+        "shipName": "ERMITA PILAR",
+        "sog": 7.7,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.617025,
+          36.539105
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 224078780,
+        "navigationalStatus": 15,
+        "shipName": "SA RATA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          151.24506000000002,
+          -23.825315
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 310.3,
+        "heading": 252,
+        "mmsi": 503646000,
+        "navigationalStatus": 0,
+        "shipName": "VB AWOONGA          ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -123.36085,
+          48.36318333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 70,
+        "heading": 74,
+        "mmsi": 563142100,
+        "navigationalStatus": 0,
+        "shipName": "EVER SUMMIT         ",
+        "sog": 11.5,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -79.79248166666666,
+          43.27994833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 244.6,
+        "heading": 329,
+        "mmsi": 316001701,
+        "navigationalStatus": 0,
+        "shipName": "JOHN D LEITCH",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          115.66300833333334,
+          -33.32007166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 267.9,
+        "heading": 47,
+        "mmsi": 503133520,
+        "navigationalStatus": 0,
+        "shipName": "SVITZER MARLSTON    ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.727248333333334,
+          51.21489999999999
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 334,
+        "heading": 333,
+        "mmsi": 269057766,
+        "navigationalStatus": 0,
+        "shipName": "VIKING EGDIR",
+        "sog": 10.5,
+        "source": "aisstream",
+        "timestamp": "11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.147006666666666,
+          53.52451166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 316.7,
+        "heading": 274,
+        "mmsi": 211591710,
+        "navigationalStatus": 5,
+        "shipName": "SCHILLIG",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -124.26977666666667,
+          46.505183333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 156,
+        "heading": 151,
+        "mmsi": 366264360,
+        "navigationalStatus": 0,
+        "shipName": "WESTERN   DAWN      ",
+        "sog": 7.7,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -70.99233333333333,
+          42.36922666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 221.5,
+        "heading": 34,
+        "mmsi": 368134210,
+        "navigationalStatus": 0,
+        "shipName": "DAUNTLESS           ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.164666666666667,
+          53.539265
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 53.7,
+        "heading": 28,
+        "mmsi": 211318180,
+        "navigationalStatus": 0,
+        "shipName": "VB BERNE            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.718723333333333,
+          54.406018333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 102.1,
+        "heading": 122,
+        "mmsi": 215845000,
+        "navigationalStatus": 5,
+        "shipName": "KANARIS 21          ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.336234999999999,
+          52.54006666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 211483790,
+        "navigationalStatus": 5,
+        "shipName": "MS LUSITANIA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.0086266666666668,
+          49.38564833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 299.7,
+        "heading": 511,
+        "mmsi": 226006780,
+        "navigationalStatus": 15,
+        "shipName": "BAC 20              ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.37943,
+          51.255138333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 205514990,
+        "navigationalStatus": 5,
+        "shipName": "MAC 4 .",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.332890000000001,
+          61.035606666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 82.7,
+        "heading": 66,
+        "mmsi": 257093980,
+        "navigationalStatus": 11,
+        "shipName": "SOELVFISKEN",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.17259,
+          63.166063333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 4,
+        "heading": 273,
+        "mmsi": 257025130,
+        "navigationalStatus": 5,
+        "shipName": "BREMSNES",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.540016666666667,
+          59.86661
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 169.1,
+        "heading": 173,
+        "mmsi": 314474000,
+        "navigationalStatus": 0,
+        "shipName": "WILSON DORDRECHT",
+        "sog": 7.2,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.265039999999999,
+          66.00106666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 131,
+        "heading": 92,
+        "mmsi": 258685000,
+        "navigationalStatus": 0,
+        "shipName": "RO NORTH            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.234331666666667,
+          62.46957166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 264.7,
+        "heading": 358,
+        "mmsi": 259039390,
+        "navigationalStatus": 8,
+        "shipName": "INNOVATOR           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.128218333333334,
+          60.60443333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 152.4,
+        "heading": 12,
+        "mmsi": 259005950,
+        "navigationalStatus": 5,
+        "shipName": "FOX ENERGY",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.738071666666666,
+          65.08756166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 258048000,
+        "navigationalStatus": 5,
+        "shipName": "LEKA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.96398,
+          51.828631666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244690121,
+        "navigationalStatus": 15,
+        "shipName": "GERSOM",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.7518616666666667,
+          37.82233166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 0,
+        "mmsi": 224095720,
+        "navigationalStatus": 0,
+        "shipName": "HISPANIA DOS",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.034141666666667,
+          51.40534
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 179,
+        "heading": 180,
+        "mmsi": 636022657,
+        "navigationalStatus": 0,
+        "shipName": "MSC DOMNA X",
+        "sog": 11.4,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          15.596656666666666,
+          56.163615
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 314,
+        "heading": 327,
+        "mmsi": 265830070,
+        "navigationalStatus": 0,
+        "shipName": "MS ANNASKAR",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.850926666666667,
+          52.42068166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 270,
+        "mmsi": 244670035,
+        "navigationalStatus": 0,
+        "shipName": "SANDRA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.559091666666666,
+          53.18345333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244870878,
+        "navigationalStatus": 8,
+        "shipName": "VARIA NOVA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.218678333333333,
+          53.361935
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 18.7,
+        "heading": 270,
+        "mmsi": 244190129,
+        "navigationalStatus": 0,
+        "shipName": "WADDENSTROOM",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.36099666666668,
+          37.810335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 369493667,
+        "navigationalStatus": 0,
+        "shipName": "CG45667",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.097111666666667,
+          54.176415
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 156.1,
+        "heading": 353,
+        "mmsi": 211881570,
+        "navigationalStatus": 0,
+        "shipName": "PILOT KLAASHAHN",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          126.59451,
+          37.46336833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 7,
+        "heading": 84,
+        "mmsi": 440300470,
+        "navigationalStatus": 0,
+        "shipName": "KCG3019",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.159806666666666,
+          51.757545
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244770648,
+        "navigationalStatus": 0,
+        "shipName": "DRS P VEER NHEMERT",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          100.54688166666666,
+          13.736803333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 291.2,
+        "heading": 511,
+        "mmsi": 369970579,
+        "navigationalStatus": 1,
+        "shipName": "MMSI-369970579",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.2736600000000005,
+          49.293351666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 59.1,
+        "heading": 60,
+        "mmsi": 311001627,
+        "navigationalStatus": 0,
+        "shipName": "SAGA SKY            ",
+        "sog": 11.3,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          122.22780666666667,
+          24.869875
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 346.3,
+        "heading": 348,
+        "mmsi": 636021469,
+        "navigationalStatus": 0,
+        "shipName": "MMSI-636021469",
+        "sog": 12.3,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          151.21113333333332,
+          -33.86066
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 186,
+        "mmsi": 503345200,
+        "navigationalStatus": 0,
+        "shipName": "CHARLOTTE           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.68766,
+          56.04474333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 166,
+        "heading": 252,
+        "mmsi": 265504660,
+        "navigationalStatus": 0,
+        "shipName": "PILOT 741 SE        ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.3969666666666667,
+          50.362928333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 74,
+        "heading": 75,
+        "mmsi": 236446000,
+        "navigationalStatus": 0,
+        "shipName": "KEY BAY             ",
+        "sog": 12.7,
+        "source": "aisstream",
+        "timestamp": "27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -2.9987833333333334,
+          53.4306
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 12,
+        "heading": 0,
+        "mmsi": 235054738,
+        "navigationalStatus": 0,
+        "shipName": "VB DONAU            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.22354,
+          46.160221666666665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 304.6,
+        "heading": 511,
+        "mmsi": 227005280,
+        "navigationalStatus": 0,
+        "shipName": "VB COGNAC           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.2130583333333333,
+          45.99995333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 256.7,
+        "heading": 511,
+        "mmsi": 227126990,
+        "navigationalStatus": 3,
+        "shipName": "MILO                ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.641978333333333,
+          51.790553333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244740772,
+        "navigationalStatus": 0,
+        "shipName": "LIESVELD",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.3068083333333336,
+          48.863905
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 226009430,
+        "navigationalStatus": 15,
+        "shipName": "JS MOUCHE   ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.45324,
+          50.90493333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 285.3,
+        "heading": 305,
+        "mmsi": 352003178,
+        "navigationalStatus": 0,
+        "shipName": "MAERSK FELIXSTOWE   ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.0787133333333334,
+          45.60948833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 312.9,
+        "heading": 314,
+        "mmsi": 241281000,
+        "navigationalStatus": 0,
+        "shipName": "HAPPY LADY          ",
+        "sog": 15.2,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.264135,
+          51.81914166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 262,
+        "heading": 511,
+        "mmsi": 244729556,
+        "navigationalStatus": 0,
+        "shipName": "DENERA",
+        "sog": 8.2,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          24.966508333333334,
+          60.16359833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 10,
+        "heading": 286,
+        "mmsi": 230705000,
+        "navigationalStatus": 0,
+        "shipName": "VIKING XPRS",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.608208333333334,
+          52.960948333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244790304,
+        "navigationalStatus": 0,
+        "shipName": "HOLLANDIA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          17.964953333333334,
+          59.354465
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 335.6,
+        "heading": 257,
+        "mmsi": 236111925,
+        "navigationalStatus": 0,
+        "shipName": "SOUND SOLUTION      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -73.49813166666667,
+          45.62542666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 261.5,
+        "heading": 245,
+        "mmsi": 316003325,
+        "navigationalStatus": 0,
+        "shipName": "OCEAN INTREPIDE     ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -7.862796666666667,
+          43.819075
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 290.5,
+        "heading": 278,
+        "mmsi": 224012980,
+        "navigationalStatus": 7,
+        "shipName": "SARRIDAL",
+        "sog": 0.7,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.470668333333332,
+          59.24467333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 153.9,
+        "heading": 161,
+        "mmsi": 258027670,
+        "navigationalStatus": 0,
+        "shipName": "RESCUE W. WILHELMSEN",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          110.42368833333333,
+          -6.946951666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 267.1,
+        "heading": 511,
+        "mmsi": 982000000,
+        "navigationalStatus": 15,
+        "shipName": "MMSI-982000000",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -93.73108333333333,
+          30.045033333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 229.6,
+        "heading": 226,
+        "mmsi": 367791530,
+        "navigationalStatus": 12,
+        "shipName": "JON GONSOULIN       ",
+        "sog": 5.1,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.34174,
+          51.88439
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 211511900,
+        "navigationalStatus": 5,
+        "shipName": "RELATIONSHIP",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.545731666666667,
+          51.693189999999994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244615370,
+        "navigationalStatus": 0,
+        "shipName": "PIERETTE ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.9580283333333335,
+          45.990188333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 140.7,
+        "heading": 139,
+        "mmsi": 226344000,
+        "navigationalStatus": 0,
+        "shipName": "SKUTEVIKEN          ",
+        "sog": 12.1,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.1435900000000006,
+          51.737295
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 243.7,
+        "heading": 511,
+        "mmsi": 244139555,
+        "navigationalStatus": 5,
+        "shipName": "CONCORDE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.467028333333333,
+          52.492815
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 211519480,
+        "navigationalStatus": 0,
+        "shipName": "FRIEDRICHSHAIN     ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.08399666666666666,
+          51.50697666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 90.7,
+        "heading": 511,
+        "mmsi": 232008822,
+        "navigationalStatus": 0,
+        "shipName": "MERCURY CLIPPER",
+        "sog": 13.6,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -131.64152,
+          55.3388
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 313.2,
+        "heading": 511,
+        "mmsi": 366855670,
+        "navigationalStatus": 0,
+        "shipName": "CAPE LOOKOUT        ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -125.24489666666666,
+          50.038106666666664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 34,
+        "heading": 34,
+        "mmsi": 316003331,
+        "navigationalStatus": 0,
+        "shipName": "VIKING STAR         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          7.197915,
+          53.335860000000004
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 146.2,
+        "heading": 276,
+        "mmsi": 232055578,
+        "navigationalStatus": 5,
+        "shipName": "PURUS CHINOOK       ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.886175,
+          58.27504833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 91.9,
+        "heading": 57,
+        "mmsi": 255915848,
+        "navigationalStatus": 5,
+        "shipName": "NORDIC FELICIA      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.780073333333333,
+          60.70148
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 350,
+        "heading": 350,
+        "mmsi": 257299000,
+        "navigationalStatus": 0,
+        "shipName": "LOS 131",
+        "sog": 22.9,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.798248333333333,
+          63.63807166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 32,
+        "heading": 280,
+        "mmsi": 257567500,
+        "navigationalStatus": 15,
+        "shipName": "LIAVAAG",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.997703333333334,
+          69.68059166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 356.5,
+        "heading": 511,
+        "mmsi": 257974800,
+        "navigationalStatus": 0,
+        "shipName": "KVAENANGSTIND",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.778128333333333,
+          45.609413333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 116,
+        "heading": 116,
+        "mmsi": 247340700,
+        "navigationalStatus": 0,
+        "shipName": "OCEAN 2   ",
+        "sog": 0.2,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.1484316666666667,
+          44.659565
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 223.5,
+        "heading": 511,
+        "mmsi": 228256980,
+        "navigationalStatus": 0,
+        "shipName": "SNS17-13            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.164723333333333,
+          53.58582833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 251.8,
+        "heading": 511,
+        "mmsi": 305415000,
+        "navigationalStatus": 0,
+        "shipName": "KERSTI",
+        "sog": 9.1,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          7.129684999999999,
+          43.586133333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 200.2,
+        "heading": 306,
+        "mmsi": 229617000,
+        "navigationalStatus": 0,
+        "shipName": "PHOENIX 2",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -157.87449333333333,
+          21.288541666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 200,
+        "heading": 200,
+        "mmsi": 338033000,
+        "navigationalStatus": 11,
+        "shipName": "KAPENA GEORGE PANUI ",
+        "sog": 5.9,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          32.146966666666664,
+          34.483333333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 127.7,
+        "heading": 126,
+        "mmsi": 341838001,
+        "navigationalStatus": 0,
+        "shipName": "VERA ROSE           ",
+        "sog": 8.2,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.564998333333333,
+          53.54667666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 323.4,
+        "heading": 322,
+        "mmsi": 211634880,
+        "navigationalStatus": 0,
+        "shipName": "GEESTEMUENDE        ",
+        "sog": 8.1,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.039963333333334,
+          51.82064166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 344,
+        "heading": 129,
+        "mmsi": 245744000,
+        "navigationalStatus": 7,
+        "shipName": "SL 23 ALBATROS      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -1.0391583333333334,
+          45.53661833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 321.9,
+        "heading": 343,
+        "mmsi": 341224001,
+        "navigationalStatus": 5,
+        "shipName": "JOHN PAUL DE JORIA  ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -3.7731516666666667,
+          53.5073
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 91.2,
+        "heading": 95,
+        "mmsi": 275486000,
+        "navigationalStatus": 0,
+        "shipName": "CEG UNIVERSE        ",
+        "sog": 10.1,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.37878833333333,
+          47.657408333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 210.7,
+        "heading": 1,
+        "mmsi": 367050980,
+        "navigationalStatus": 0,
+        "shipName": "WIZARD",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.17978,
+          51.742536666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 99.9,
+        "heading": 511,
+        "mmsi": 244700769,
+        "navigationalStatus": 0,
+        "shipName": "WEST EUROPA",
+        "sog": 5.3,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.87528,
+          51.80641166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 0,
+        "heading": 511,
+        "mmsi": 244710446,
+        "navigationalStatus": 0,
+        "shipName": "FRANS",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.9510716666666665,
+          53.05405
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 338.9,
+        "heading": 63,
+        "mmsi": 244212000,
+        "navigationalStatus": 0,
+        "shipName": "YE-83 SCHELPDIER    ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          23.529033333333334,
+          38.02543333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 310,
+        "heading": 33,
+        "mmsi": 241871000,
+        "navigationalStatus": 0,
+        "shipName": "ANASTASIA K II      ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.194533333333334,
+          42.25808333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 337.6,
+        "heading": 337,
+        "mmsi": 538071476,
+        "navigationalStatus": 0,
+        "shipName": "KISMET              ",
+        "sog": 13.5,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          114.16045000000001,
+          22.287325
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 90,
+        "heading": 200,
+        "mmsi": 477997083,
+        "navigationalStatus": 8,
+        "shipName": "XIN MING ZHU X",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          1.7428633333333332,
+          51.10653
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 37,
+        "heading": 40,
+        "mmsi": 244160000,
+        "navigationalStatus": 0,
+        "shipName": "PARKGRACHT          ",
+        "sog": 11.2,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -2.4369500000000004,
+          50.56948333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 245.9,
+        "heading": 270,
+        "mmsi": 235075439,
+        "navigationalStatus": 5,
+        "shipName": "MAIDEN CASTLE       ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.717621666666668,
+          57.668645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 81.2,
+        "heading": 80,
+        "mmsi": 219429000,
+        "navigationalStatus": 7,
+        "shipName": "L 842 HELLE KARIN   ",
+        "sog": 9,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          18.076031666666665,
+          59.328765
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 157.5,
+        "heading": 53,
+        "mmsi": 265649360,
+        "navigationalStatus": 15,
+        "shipName": "NAMDO               ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.432616666666666,
+          51.90591833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 209.9,
+        "heading": 57,
+        "mmsi": 235099969,
+        "navigationalStatus": 5,
+        "shipName": "AURORA VENTURE      ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.03211666666667,
+          35.09645
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 22.9,
+        "heading": 511,
+        "mmsi": 440172820,
+        "navigationalStatus": 15,
+        "shipName": "113YEON CHANG ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.29208166666668,
+          37.79158833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 153.4,
+        "heading": 511,
+        "mmsi": 367269000,
+        "navigationalStatus": 0,
+        "shipName": "CG ACTIVE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.918693333333332,
+          53.543225
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 358.1,
+        "heading": 269,
+        "mmsi": 218028060,
+        "navigationalStatus": 0,
+        "shipName": "VB SPIRIT           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "35"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -97.40926166666667,
+          27.811711666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 105.6,
+        "heading": 180,
+        "mmsi": 368106830,
+        "navigationalStatus": 5,
+        "shipName": "COOPER K            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.12714,
+          51.47420666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 106.9,
+        "heading": 511,
+        "mmsi": 244100345,
+        "navigationalStatus": 0,
+        "shipName": "C'EST LA VIE YE7",
+        "sog": 6,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.028358333333333,
+          51.962698333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244700816,
+        "navigationalStatus": 12,
+        "shipName": "LEVANTE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          2.514301666666667,
+          51.67225166666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 38.1,
+        "heading": 37,
+        "mmsi": 538011060,
+        "navigationalStatus": 0,
+        "shipName": "HSL BUNBURY         ",
+        "sog": 8.8,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.0801983333333336,
+          51.657718333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 155.6,
+        "heading": 233,
+        "mmsi": 275538000,
+        "navigationalStatus": 0,
+        "shipName": "MO7                 ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          126.60000166666667,
+          37.45626666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 318.9,
+        "heading": 511,
+        "mmsi": 440300570,
+        "navigationalStatus": 0,
+        "shipName": "PU RUN NA RA HO@@@BM",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          3.8810833333333337,
+          52.04877666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 244,
+        "heading": 511,
+        "mmsi": 245351000,
+        "navigationalStatus": 5,
+        "shipName": "TRIP JUNIOR         ",
+        "sog": 3.7,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          15.396243333333333,
+          67.13964333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 166,
+        "mmsi": 257870700,
+        "navigationalStatus": 0,
+        "shipName": "MMSI-257870700",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.03868,
+          35.099466666666665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 345,
+        "heading": 511,
+        "mmsi": 440107530,
+        "navigationalStatus": 15,
+        "shipName": "HAEYANGHWANKYUNGJOSA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -2.0795916666666665,
+          57.143995000000004
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 257.1,
+        "heading": 287,
+        "mmsi": 235060142,
+        "navigationalStatus": 0,
+        "shipName": "SEA HAVEN           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          8.749543333333333,
+          41.921503333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 209.7,
+        "heading": 126,
+        "mmsi": 538071393,
+        "navigationalStatus": 0,
+        "shipName": "HORIZONS III",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          0.7455700000000001,
+          49.52068833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 107.7,
+        "heading": 111,
+        "mmsi": 269057372,
+        "navigationalStatus": 0,
+        "shipName": "EXCELLENCE ROYAL",
+        "sog": 8.1,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          13.449375,
+          52.50120666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 211550490,
+        "navigationalStatus": 0,
+        "shipName": "SUNCAT-46           ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.499685,
+          52.038626666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244479446,
+        "navigationalStatus": 0,
+        "shipName": "NETWAVE SYSTEMS DEMO",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -122.382335,
+          47.65808166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 359.6,
+        "heading": 511,
+        "mmsi": 367041530,
+        "navigationalStatus": 0,
+        "shipName": "HAIDA CHIEF ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          28.57070666666667,
+          40.76806666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 35,
+        "heading": 37,
+        "mmsi": 636014185,
+        "navigationalStatus": 0,
+        "shipName": "MMSI-636014185",
+        "sog": 10.3,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.920258333333333,
+          53.543058333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 26.5,
+        "heading": 270,
+        "mmsi": 211676580,
+        "navigationalStatus": 0,
+        "shipName": "VB RESOLUT",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.851441666666667,
+          52.420631666666665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 341,
+        "heading": 511,
+        "mmsi": 244670520,
+        "navigationalStatus": 0,
+        "shipName": "LIZZY               ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.357069999999999,
+          52.88632333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 328.7,
+        "heading": 511,
+        "mmsi": 244670420,
+        "navigationalStatus": 15,
+        "shipName": "HOOP DOET LEVEN     ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.148596666666666,
+          57.44808666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 238.6,
+        "heading": 236,
+        "mmsi": 244063000,
+        "navigationalStatus": 0,
+        "shipName": "LECKO               ",
+        "sog": 9,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.13968,
+          51.96168333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 343.2,
+        "heading": 40,
+        "mmsi": 245821000,
+        "navigationalStatus": 0,
+        "shipName": "VB SIRIUS           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          23.4271,
+          37.74137833333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 240513800,
+        "navigationalStatus": 15,
+        "shipName": "ITHAKA",
+        "sog": 0.2,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.702839999999999,
+          59.061613333333334
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 8.1,
+        "heading": 511,
+        "mmsi": 257409900,
+        "navigationalStatus": 0,
+        "shipName": "ANNE KATHRINE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          5.739093333333333,
+          51.768611666666665
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 326.5,
+        "heading": 323,
+        "mmsi": 205567990,
+        "navigationalStatus": 5,
+        "shipName": "ALCATRAZ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -5.881476666666667,
+          50.763855
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 348.4,
+        "heading": 344,
+        "mmsi": 212163000,
+        "navigationalStatus": 3,
+        "shipName": "UNION ONYX          ",
+        "sog": 3,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -121.799715,
+          35.589929999999995
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 324.5,
+        "heading": 326,
+        "mmsi": 205229000,
+        "navigationalStatus": 0,
+        "shipName": "ORION               ",
+        "sog": 9.1,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          11.127226666666667,
+          57.32098
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 165.3,
+        "heading": 335,
+        "mmsi": 219036078,
+        "navigationalStatus": 7,
+        "shipName": "TORNADO             ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          9.952718333333333,
+          53.53080166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 232.9,
+        "heading": 343,
+        "mmsi": 477148800,
+        "navigationalStatus": 5,
+        "shipName": "COSCO SHIPPING ARIES",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.342135,
+          51.326258333333335
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 78.2,
+        "heading": 511,
+        "mmsi": 205391690,
+        "navigationalStatus": 0,
+        "shipName": "SPLENDOR",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          4.850255000000001,
+          53.03888666666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 124,
+        "heading": 117,
+        "mmsi": 244710106,
+        "navigationalStatus": 0,
+        "shipName": "JACOLIEN            ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          129.06904833333334,
+          35.110686666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 110.4,
+        "heading": 17,
+        "mmsi": 440139260,
+        "navigationalStatus": 0,
+        "shipName": "KOREA 401           ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          121.77087833333333,
+          25.162748333333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 157.3,
+        "heading": 511,
+        "mmsi": 416005273,
+        "navigationalStatus": 15,
+        "shipName": "MMSI-416005273",
+        "sog": 0.4,
+        "source": "aisstream",
+        "timestamp": "31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -0.064865,
+          51.50147833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 232033828,
+        "navigationalStatus": 0,
+        "shipName": "SWS ENTERPRISE",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.068969999999999,
+          52.00251
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 360,
+        "heading": 511,
+        "mmsi": 244650297,
+        "navigationalStatus": 5,
+        "shipName": "MY FAIR LADY",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          -4.3791899999999995,
+          47.407291666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 189.7,
+        "heading": 511,
+        "mmsi": 228035600,
+        "navigationalStatus": 0,
+        "shipName": "F/V LE LAGON        ",
+        "sog": 3.9,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          14.587943333333333,
+          53.451951666666666
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 321.6,
+        "heading": 113,
+        "mmsi": 261186413,
+        "navigationalStatus": 5,
+        "shipName": "FAIRPLAY II         ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          12.718998333333333,
+          67.65430833333333
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 281.8,
+        "heading": 511,
+        "mmsi": 257497500,
+        "navigationalStatus": 7,
+        "shipName": "TINDSKJAER          ",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.695908333333334,
+          62.701753333333336
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 7,
+        "heading": 327,
+        "mmsi": 257016800,
+        "navigationalStatus": 0,
+        "shipName": "SJOVAKT             ",
+        "sog": 0.1,
+        "source": "aisstream",
+        "timestamp": "19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          6.143996666666666,
+          59.26940166666667
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cog": 349.3,
+        "heading": 511,
+        "mmsi": 257703800,
+        "navigationalStatus": 0,
+        "shipName": "ERIKA",
+        "sog": 0,
+        "source": "aisstream",
+        "timestamp": "32"
+      }
+    }
+  ]
+}

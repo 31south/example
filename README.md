@@ -10,7 +10,9 @@ Before you can use these examples, you will need to sign up for an AISStream API
 
 To run the Golang example, you will need to have Go installed on your system.
 
-Clone the repository: `git clone https://github.com/aisstream/example`. Navigate to the golang directory: `cd example/golang`. Install the dependencies: `go get -d`. Replace `"<YOUR API KEY>"` in the `main.go` file with your AISStream API key. Run the example: `go run main.go`.
+Clone the repository: `git clone https://github.com/aisstream/example`. Navigate to the golang directory: `cd example/golang`. Install the dependencies: `go get -d`. Export your AISStream API key: `export AISSTREAM_API_KEY="<YOUR API KEY>"`. Run the GIS-oriented exporter: `go run main.go ships.geojson`.
+
+This script streams AIS position reports and writes them as GeoJSON FeatureCollection data, which can be opened directly in QGIS or loaded into web map libraries such as Kepler.gl, deck.gl, or Mapbox GL.
 
 ### Python Example
 

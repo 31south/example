@@ -1,16 +1,17 @@
-import WebSocket from "ws"; // npm install ws
+import WebSocket from "ws";
+import { buildSubscriptionMessage } from "./aisstream-client.js";
+
 const socket = new WebSocket("wss://stream.aisstream.io/v0/stream");
-const API_KEY = process.env.AISSTREAM_API_KEY; // Would need to be established first
-socket.addEventListener("open", (_) => {
-  const subscriptionMessage = {
-    APIkey: API_KEY,
-    BoundingBoxes: [
-      [
-        [-180, -90],
-        [180, 90],
-      ],
-    ],
-  };
+const API_KEY = process.env.AISSTREAM_API_KEY;
+
+socket.addEventListener("open", () => {
+  if (!API_KEY) {
+    console.error("AISSTREAM_API_KEY is not set. Export it before running this example.");
+    socket.close();
+    return;
+  }
+
+  const subscriptionMessage = buildSubscriptionMessage(API_KEY);
   console.log(JSON.stringify(subscriptionMessage));
   socket.send(JSON.stringify(subscriptionMessage));
 });
